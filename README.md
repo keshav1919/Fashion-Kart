@@ -1,3 +1,23 @@
+ <div className="">
+                                {/* <Heart />
+                                <Sun />
+                                <Moon />
+                                <Star /> */}
+                            </div>
+
+                            <button onClick={toggleTheme}>
+                                {
+                                    theme === 'dark' ? <Sun /> : <Moon/>
+                                }
+                            </button>
+
+
+
+
+
+
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
