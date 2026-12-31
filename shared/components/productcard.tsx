@@ -1,31 +1,8 @@
-import { CatIcon } from "lucide-react"
 import WishlistButton from "./wishlistHeart"
-import Link from "next/link"
-
-// (parameter) product: {
-//  catogary: string;
-//  title: string;
-//  orignalPrice: number;
-//  sellPrice: number;
-//  discount: number;
-//  thumbnale: string;
-//  badge: string;
-// }
-interface Product {
-  id: number,
-  catogary: string,
-  title: string,
-  orignalPrice: number,
-  sellPrice: number,
-  discount: number,
-  thumbnale: string,
-  // images? : string
-  badge: string,
-
-}
+import Productasas from "@/types/product"
 
 interface ProductCardProps {
-  product: Product
+  product: Productasas
 }
 
 const Productcard = ({ product }: ProductCardProps) => {
